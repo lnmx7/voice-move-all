@@ -5,7 +5,7 @@
 [🌐 Live page / صفحة المشروع](https://ahmadds.qzz.io/w/voice-move-all)
 
 **Language:** JavaScript  
-`Discord` `Discord.js` `Slash Commands` `Voice` `Moderation` `Move Members` `Bot` `Code`
+`Discord` `discord.js` `Slash Commands` `Voice` `Moderation` `Move Members` `Bot` `Code`
 
 ## 🚀 Setup
 1. Put the code in a `vmove.js` file inside the `commands` folder
